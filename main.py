@@ -97,6 +97,8 @@ def main() -> int:
     emit(text)
     confirm(text)
     print(f"wrote and confirmed {len(text)} characters to {OUTPUT_PATH}")
+    # Also print the entry itself, so a run shows exactly what was filed.
+    print(text)
     return 0
 
 
